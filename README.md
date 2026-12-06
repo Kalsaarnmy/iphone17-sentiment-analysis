@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Analisis Sentimen Publik iPhone 17: Logistic Regression vs Fine-Tuning IndoBERT
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
@@ -152,3 +153,7 @@ WordCloud, matplotlib, seaborn, Streamlit, Google Colab.
 - Wilie, B., et al. (2020). *IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding*. AACL-IJCNLP 2020 (sumber model `indobenchmark/indobert-large-p1`).
 - Koto, F., & Rahmaningtyas, G. Y. (2017). *InSet Lexicon: Evaluation of a Word List for Indonesian Sentiment Analysis in Microblogs*. IALP 2017 (https://github.com/fajri91/InSet)
 - YouTube Data API v3 (https://developers.google.com/youtube/v3)
+=======
+# iphone17-sentiment-analysis
+Comparative sentiment analysis of iPhone 17 using Traditional Machine Learning and IndoBERT to analyze public opinions and sentiment.
+>>>>>>> c9d3c1c8c6593cedce74d319ae42a82a248e9b4b
