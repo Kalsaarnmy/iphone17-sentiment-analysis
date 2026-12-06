@@ -1,0 +1,18 @@
+# Secrets
+.env
+*.key
+
+# Model & checkpoint besar (simpan di Hugging Face Hub / Drive, bukan di Git)
+indoBERT_model/
+*.safetensors
+*.bin
+*.joblib
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
