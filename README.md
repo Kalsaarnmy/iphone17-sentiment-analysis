@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Analisis Sentimen Publik iPhone 17: Logistic Regression vs Fine-Tuning IndoBERT
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
